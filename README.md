@@ -100,11 +100,10 @@ const ameerRizvi = {
 <br/><br/>
 
 <!-- Activity Graph -->
-<!-- GitHub Activity Graph -->
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=rizvi313&theme=tokyo-night&bg_color=0d1117&color=a78bfa&line=7c3aed&point=ffffff&area=true&hide_border=true"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rizvi313&theme=tokyonight"
   width="95%"
-  alt="GitHub Contribution Activity Graph"
+  alt="GitHub Profile Summary"
 />
 </div>
 
