@@ -95,18 +95,10 @@ const ameerRizvi = {
 ## 📊 GitHub Stats
 
 <br/>
+
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=rizvi313&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&rank_icon=github" height="165" />
 &nbsp;
 <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rizvi313&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9&langs_count=8" height="165" />
-&nbsp;
-&nbsp;
-&nbsp;
-<img src="https://skillicons.dev/icons?i=react,nodejs,wordpress,js,html,css,mysql,php,git&perline=9&theme=dark" />
-&nbsp;
-
-<br/><br/>
-
-<!-- img src="https://github-readme-streak-stats.herokuapp.com/?user=rizvi313&theme=tokyonight&hide_border=true&background=0d1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa" width="60%" /-->
 
 <br/><br/>
 
